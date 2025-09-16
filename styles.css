@@ -1,0 +1,183 @@
+/* Reset defaults */
+body, h1, h2, h3, p, ul, li, a {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body and fonts */
+body {
+  font-family: 'Roboto', Arial, sans-serif;
+  background: #f4f6fb;
+  color: #222;
+  line-height: 1.6;
+}
+
+/* Container */
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+/* Header & footer gradient */
+.site-header.gradient, .site-footer.gradient {
+  background: linear-gradient(90deg, #4e54c8 0%, #8f94fb 100%);
+  color: #fff;
+  padding: 32px 0 24px 0;
+  text-align: center;
+}
+
+/* Footer */
+.site-footer {
+  font-size: 1rem;
+  padding: 16px 0;
+}
+
+/* Profile photo */
+.profile-photo {
+  width: 140px;
+  height: 140px;
+  border-radius: 24px;
+  border: 4px solid #fff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  margin-bottom: 16px;
+  object-fit: cover;
+}
+
+/* Buttons */
+.btn, .btn-project {
+  display: inline-block;
+  background: #4e54c8;
+  color: #fff;
+  padding: 10px 22px;
+  border-radius: 24px;
+  text-decoration: none;
+  font-weight: 600;
+  margin: 6px 6px 6px 0;
+  transition: background 0.2s;
+}
+.btn:hover, .btn-project:hover {
+  background: #222;
+  color: #fff;
+}
+
+/* Section headings */
+h2 {
+  color: #4e54c8;
+  margin-bottom: 12px;
+  font-family: 'Montserrat', Arial, sans-serif;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* Job/project cards */
+.job {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(78,84,200,0.08);
+  padding: 18px 22px;
+  margin-bottom: 18px;
+}
+
+/* Skills list */
+.skills {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.skills li {
+  background: #e0e4ff;
+  color: #4e54c8;
+  padding: 6px 14px;
+  border-radius: 16px;
+  font-size: 1rem;
+}
+
+/* Links */
+a {
+  color: #4e54c8;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+  .container {
+    padding: 10px;
+  }
+  .header-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+  .profile-photo {
+    margin-bottom: 10px;
+  }
+}
+
+/* Header grid */
+.header-grid {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+.profile {
+  flex-shrink: 0;
+}
+.title {
+  flex: 1;
+}
+
+/* Skip link for accessibility */
+.skip-link {
+  position: absolute;
+  left: -999px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  z-index: 100;
+  background: #4e54c8;
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 0 0 8px 8px;
+}
+.skip-link:focus {
+  left: 10px;
+  top: 10px;
+  width: auto;
+  height: auto;
+  outline: 2px solid #fff;
+}
+
+/* Project images */
+.project-image {
+  max-width: 100%;
+  height: auto;
+  border-radius: 16px;
+  margin-bottom: 18px;
+  box-shadow: 0 4px 16px rgba(78,84,200,0.15);
+  object-fit: cover;
+}
+
+/* Misc */
+.meta {
+  color: #666;
+  font-size: 0.95rem;
+  margin-bottom: 8px;
+}
+.objective {
+  margin: 10px 0 18px 0;
+  font-size: 1.1rem;
+}
+
+  img[src="Workday.png"] {
+  max-width: 500px; 
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto 18px auto;
+}
